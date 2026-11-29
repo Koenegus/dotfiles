@@ -304,7 +304,7 @@
        </item>
 	  </menu>
     </menu>
-
+    <menu id="submenu-vitu" label="Virtualization" icon="/usr/local/share/icons/Papirus/48x48/apps/virtualbox-ose.svg">
 	<menu id="submenu-bhyve" label="bhyve" icon="/home/ivan/Pictures/icons/bhyve.png">
       <menu id="submenu-vmbhyve" label="vm-bhyve" icon="/home/ivan/Pictures/icons/bhyve.png">
        <item label="Start Service">
@@ -335,6 +335,14 @@
           <command>vncviewer 127.0.0.1:5900</command>
         </action>
      </item>
+   </menu>
+    <menu id="submenu-qemu" label="QEMU" icon="/usr/local/share/icons/Papirus/48x48/apps/qemu.svg">
+        <item label="MacOS__X" icon='/usr/local/share/icons/Papirus/48x48/apps/distributor-logo-mac.svg'>
+        <action name="Execute">
+            <command>/home/ivan/Scripts/macos.sh</command>
+        </action>
+     </item>
+    </menu>
    </menu>
 
     <menu id="submenu-otros" label="Misc" icon="/usr/local/share/icons/Papirus/48x48/categories/xfce-ui.svg">
