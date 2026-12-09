@@ -212,6 +212,11 @@
 		   <command>melonDS</command>
         </action>
        </item>
+	   <item label="Flycast" icon ="/usr/local/share/icons/Papirus/48x48/apps/flycast.svg">
+        <action name="Execute">
+		   <command>flycast</command>
+        </action>
+       </item>
 	   <item label="RMG" icon ="/usr/local/share/icons/Papirus/48x48/apps/rmg.svg">
         <action name="Execute">
 		   <command>RMG</command>
@@ -337,7 +342,7 @@
      </item>
    </menu>
     <menu id="submenu-qemu" label="QEMU" icon="/usr/local/share/icons/Papirus/48x48/apps/qemu.svg">
-        <item label="MacOS__X" icon='/usr/local/share/icons/Papirus/48x48/apps/distributor-logo-mac.svg'>
+        <item label="MacOS X - Tiger" icon='/usr/local/share/icons/Papirus/48x48/apps/distributor-logo-mac.svg'>
         <action name="Execute">
             <command>/home/ivan/Scripts/macos.sh</command>
         </action>
@@ -426,7 +431,7 @@
         </item>
 		<item label="/etc/wpa__supplicant.conf">
         <action name="Execute">
-		  <command>st -f "monospace:size=11" -e doas nvim /usr/local/etc/wifibox/wpa_supplicant/wpa_supplicant.conf</command>
+		  <command>st -f "monospace:size=11" -e doas nvim /etc/wpa_supplicant.conf</command>
         </action>
 		</item>
 		<item label="/etc/devfs.rules">
