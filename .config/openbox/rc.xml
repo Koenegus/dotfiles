@@ -745,5 +745,10 @@
     <!-- controls if icons appear in the client-list-(combined-)menu -->
     <manageDesktops>yes</manageDesktops>
     <!-- show the manage desktops section in the client-list-(combined-)menu -->
-  </menu>
+    </menu>
+   <applications>
+    <application class="st-256color">
+      <decor>no</decor>
+   </application>
+  </applications>
 </openbox_config>
