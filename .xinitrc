@@ -26,7 +26,7 @@ mpg123 /home/ivan/Music/Sounds/macOS_X.mp3 > /dev/dsp 2> /dev/null &
 
 xbindkeys &
 tint2 &
-CloseFX --close-only &
+CloseFX --close-only --ws-slide &
 
 /home/ivan/Scripts/dzen2.sh &
 
