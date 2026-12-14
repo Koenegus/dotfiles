@@ -54,8 +54,8 @@
       S: shade (roll up/down)
       D: omnipresent (on all desktops).
   -->
-    <keepBorder>no</keepBorder>
-    <animateIconify>yes</animateIconify>
+    <keepBorder>yes</keepBorder>
+    <animateIconify>no</animateIconify>
     <font place="ActiveWindow">
       <name>JetBrainsMono Nerd Font Semi-Bold</name>
       <size>9</size>
