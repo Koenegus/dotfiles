@@ -26,11 +26,12 @@ mpg123 /home/ivan/Music/Sounds/macOS_X.mp3 > /dev/dsp 2> /dev/null &
 
 xbindkeys &
 tint2 &
-minuano --close-only --ws-slide --minimize genie &
+#minuano --close-only --ws-slide --minimize genie &
 /home/ivan/Scripts/dzen2.sh &
 
 xidle -area 3 -delay 0 -sw -program "/usr/local/bin/skippy-xd" &
 xidle -area 3 -delay 0 -se -program "/home/ivan/Scripts/desktop.sh" &
-sleep 1 && exec openbox
+sleep 1 && exec minuano
+#sleep 1 && exec openbox
 '
 
