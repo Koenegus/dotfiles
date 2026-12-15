@@ -384,9 +384,9 @@
           <command>tint2conf</command>
         </action>
       </item>
-      <item label="Openbox config" icon ="/usr/local/share/icons/Papirus/48x48/apps/openbox.svg ">
+      <item label="Minuano config" icon ="/usr/local/share/icons/Papirus/48x48/apps/openbox.svg ">
         <action name="Execute">
-          <command>obconf</command>
+          <command>minuanoconf</command>
         </action>
       </item>
       <item label="Fossmixer" icon ="/usr/local/share/icons/Papirus/48x48/apps/pavucontrol.svg ">

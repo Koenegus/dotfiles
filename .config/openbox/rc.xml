@@ -751,4 +751,20 @@
       <decor>no</decor>
     </application>
   </applications>
+  <effects>
+    <enabled>yes</enabled>
+    <open>none</open>
+    <close>particles</close>
+    <trayClose>zoom</trayClose>
+    <minimize>genie</minimize>
+    <minimizeDuration>0</minimizeDuration>
+    <maximizeDuration>220</maximizeDuration>
+    <workspaceDuration>240</workspaceDuration>
+    <fps>60</fps>
+    <particles>500</particles>
+    <minimizeRestore>yes</minimizeRestore>
+    <maximize>no</maximize>
+    <workspaceSlide>yes</workspaceSlide>
+    <workspaceFull>no</workspaceFull>
+  </effects>
 </openbox_config>
