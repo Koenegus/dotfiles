@@ -48,6 +48,8 @@ case $op in
                 ;;
         mono)   $random $dir/OSTs/Monogatari\ Series/*/*.mp3
                 ;;
+        q)      echo "ciao $USER"
+                ;;
         quit)   echo "ciao $USER"
                 ;;
         exit)   echo "ciao $USER"
