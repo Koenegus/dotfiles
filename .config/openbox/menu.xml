@@ -19,6 +19,11 @@
           <command>claws-mail</command>
         </action>
 		</item>
+       <item label="Zapfast" icon ="/usr/local/share/icons/Papirus/48x48/apps/whatsapp.svg">
+        <action name="Execute">
+          <command>zapfast</command>
+        </action>
+    </item>
 
 	  <menu id="submenu-internet" label="Browsers" icon="/usr/local/share/icons/Papirus/48x48/apps/knemo.svg">
 	   <item label="Librewolf" icon="/usr/local/share/icons/Papirus/48x48/apps/librewolf.svg">
@@ -77,11 +82,6 @@
           <command>codium</command>
         </action>
        </item>
-       <item label="Modelio" icon ="/usr/local/share/icons/Papirus/48x48/apps/modelio.svg">
-        <action name="Execute">
-          <command>modelio</command>
-         </action>
-        </item>
    </menu>
 
    <menu id="submenu-graphics" label="Graphics" icon="/usr/local/share/icons/Papirus/48x48/categories/gnome-paint.svg">
@@ -107,21 +107,11 @@
        </item>
    </menu>
    <menu id="submenu-media" label="Multimedia" icon="/usr/local/share/icons/Papirus/48x48/categories/video-player.svg">
-      <item label="Calibre" icon ="/usr/local/share/icons/Papirus/48x48/apps/calibre.svg ">
-        <action name="Execute">
-          <command>calibre</command>
-        </action>
-      </item>
       <item label="Audacity" icon ="/usr/local/share/icons/Papirus/48x48/apps/audacity.svg ">
         <action name="Execute">
           <command>audacity</command>
         </action>
      </item>
-     <item label="FreeTube" icon ="/usr/local/share/icons/Papirus/48x48/apps/freetube.svg">
-        <action name="Execute">
-          <command>freetube</command>
-        </action>
-      </item>
       <item label="QWinFF" icon ="/usr/local/share/icons/Papirus/48x48/apps/ffmpeg.svg ">
         <action name="Execute">
           <command>qwinff</command>
@@ -142,11 +132,6 @@
        <item label="Telegram" icon ="/usr/local/share/icons/Papirus/48x48/apps/telegram.svg ">
         <action name="Execute">
           <command>Telegram</command>
-        </action>
-       </item>
-       <item label="Zapfast" icon ="/usr/local/share/icons/Papirus/48x48/apps/whatsapp.svg">
-        <action name="Execute">
-          <command>zapfast</command>
         </action>
        </item>
        <item label="DiscordBSD" icon ="/usr/local/share/icons/Papirus/48x48/apps/discord.svg">
@@ -215,6 +200,11 @@
 	   <item label="Flycast" icon ="/usr/local/share/icons/Papirus/48x48/apps/flycast.svg">
         <action name="Execute">
 		   <command>flycast</command>
+        </action>
+     </item>
+       <item label="Ymir" icon ="/home/ivan/Pictures/icons/saturn.png">
+        <action name="Execute">
+		   <command>ymir-sdl3</command>
         </action>
        </item>
 	   <item label="RMG" icon ="/usr/local/share/icons/Papirus/48x48/apps/rmg.svg">
@@ -309,7 +299,6 @@
        </item>
 	  </menu>
     </menu>
-    <menu id="submenu-vitu" label="Virtualization" icon="/usr/local/share/icons/Papirus/48x48/apps/virtualbox-ose.svg">
 	<menu id="submenu-bhyve" label="bhyve" icon="/home/ivan/Pictures/icons/bhyve.png">
       <menu id="submenu-vmbhyve" label="vm-bhyve" icon="/home/ivan/Pictures/icons/bhyve.png">
        <item label="Start Service">
@@ -341,15 +330,6 @@
         </action>
      </item>
    </menu>
-    <menu id="submenu-qemu" label="QEMU" icon="/usr/local/share/icons/Papirus/48x48/apps/qemu.svg">
-        <item label="MacOS X - Tiger" icon='/usr/local/share/icons/Papirus/48x48/apps/distributor-logo-mac.svg'>
-        <action name="Execute">
-            <command>/home/ivan/Scripts/macos.sh</command>
-        </action>
-     </item>
-    </menu>
-   </menu>
-
     <menu id="submenu-otros" label="Misc" icon="/usr/local/share/icons/Papirus/48x48/categories/xfce-ui.svg">
        <item label="Anki" icon ="/usr/local/share/icons/Papirus/48x48/apps/anki.svg">
         <action name="Execute">

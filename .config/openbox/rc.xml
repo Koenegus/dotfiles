@@ -753,7 +753,7 @@
   </applications>
   <effects>
     <enabled>yes</enabled>
-    <open>none</open>
+    <open>zoom</open>
     <close>particles</close>
     <trayClose>zoom</trayClose>
     <minimize>genie</minimize>
@@ -763,8 +763,12 @@
     <fps>60</fps>
     <particles>500</particles>
     <minimizeRestore>yes</minimizeRestore>
-    <maximize>no</maximize>
+    <maximize>yes</maximize>
     <workspaceSlide>yes</workspaceSlide>
     <workspaceFull>no</workspaceFull>
+    <jiggle>yes</jiggle>
+    <openDuration>220</openDuration>
+    <closeDuration>0</closeDuration>
+    <jiggleIntensity>20</jiggleIntensity>
   </effects>
 </openbox_config>
