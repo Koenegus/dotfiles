@@ -18,7 +18,7 @@ xsetroot -cursor_name left_ptr
 setxkbmap -layout br -variant thinkpad
 xhost +local:
 
-feh --bg-fill ~/Pictures/Wallpapers/nocchi3.jpg &
+feh --bg-fill ~/Pictures/Wallpapers/hayate_all.jpg &
 picom &
 redshift -l -27.596670:-48.549170 -t 6000:4800 &
 tmux new-session -d -s chat_session nchat &
@@ -26,12 +26,10 @@ mpg123 /home/ivan/Music/Sounds/macOS_X.mp3 > /dev/dsp 2> /dev/null &
 
 xbindkeys &
 tint2 &
-#minuano --close-only --ws-slide --minimize genie &
 /home/ivan/Scripts/dzen2.sh &
 
 xidle -area 3 -delay 0 -sw -program "/usr/local/bin/skippy-xd" &
 xidle -area 3 -delay 0 -se -program "/home/ivan/Scripts/desktop.sh" &
-sleep 1 && exec minuano
-#sleep 1 && exec openbox
+exec minuano
 '
 
