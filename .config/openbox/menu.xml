@@ -13,7 +13,6 @@
         <command>pcmanfm</command>
       </action>
 	</item>
-
        <item label="Claws Mail" icon="/usr/local/share/icons/hicolor/48x48/apps/claws-mail.png">
         <action name="Execute">
           <command>claws-mail</command>
@@ -62,16 +61,16 @@
    </menu>
 
    <menu id="submenu-office" label="Editors" icon="/usr/local/share/icons/Papirus/48x48/apps/wxHexEditor.svg">
+      <item label="Libreoffice" icon ="/usr/local/share/icons/Papirus/48x48/apps/libreoffice.svg ">
+        <action name="Execute">
+          <command>libreoffice</command>
+        </action>
+       </item>
 		<item label="Leafpad" icon ="/home/ivan/Pictures/icons/LeafpadLogo.svg ">
         <action name="Execute">
           <command>leafpad</command>
         </action>
        </item>
-      <item label="Libreoffice" icon ="/usr/local/share/icons/Papirus/48x48/apps/libreoffice.svg ">
-        <action name="Execute">
-          <command>libreoffice</command>
-        </action>
-		</item>
       <item label="Geany" icon ="/usr/local/share/icons/Papirus/48x48/apps/geany.svg">
         <action name="Execute">
           <command>geany</command>
@@ -297,7 +296,14 @@
 				 <command>/home/ivan/Scripts/micropolis.sh</command>
 		 </action>
        </item>
-	  </menu>
+     </menu>
+      <menu>
+	  </item>
+      <item label="Steam" icon="/usr/local/share/icons/Papirus/48x48/apps/steam.svg">
+		 <action name ="Execute">
+				 <command>steam64</command>
+		 </action>
+       </item>
     </menu>
 	<menu id="submenu-bhyve" label="bhyve" icon="/home/ivan/Pictures/icons/bhyve.png">
       <menu id="submenu-vmbhyve" label="vm-bhyve" icon="/home/ivan/Pictures/icons/bhyve.png">
