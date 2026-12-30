@@ -299,11 +299,6 @@
      </menu>
       <menu>
 	  </item>
-      <item label="Steam" icon="/usr/local/share/icons/Papirus/48x48/apps/steam.svg">
-		 <action name ="Execute">
-				 <command>steam64</command>
-		 </action>
-       </item>
     </menu>
 	<menu id="submenu-bhyve" label="bhyve" icon="/home/ivan/Pictures/icons/bhyve.png">
       <menu id="submenu-vmbhyve" label="vm-bhyve" icon="/home/ivan/Pictures/icons/bhyve.png">

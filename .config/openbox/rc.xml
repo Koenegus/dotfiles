@@ -751,7 +751,7 @@
     <open>zoom</open>
     <close>particles</close>
     <trayClose>zoom</trayClose>
-    <minimize>genie</minimize>
+    <minimize>scale</minimize>
     <minimizeDuration>0</minimizeDuration>
     <maximizeDuration>220</maximizeDuration>
     <workspaceDuration>240</workspaceDuration>
@@ -762,7 +762,7 @@
     <workspaceSlide>yes</workspaceSlide>
     <workspaceFull>no</workspaceFull>
     <jiggle>yes</jiggle>
-    <openDuration>220</openDuration>
+    <openDuration>240</openDuration>
     <closeDuration>0</closeDuration>
     <jiggleIntensity>20</jiggleIntensity>
     <shade>yes</shade>
