@@ -114,7 +114,7 @@ slock)
     slock &
 	;;
 Wifi)
-    /home/ivan/Scripts/:re.sh &
+    wifimgr &
 	;;
 Suspend)
     /home/ivan/Scripts/lock.sh &
